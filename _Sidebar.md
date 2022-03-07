@@ -1,6 +1,6 @@
 ### Getting Started
 
-[Getting Starte](https://github.com/hammy3502/mc-vr-api/wiki/Getting-Started)
+[Getting Started](https://github.com/hammy3502/mc-vr-api/wiki/Getting-Started)
 
 [Version Compatibility](https://github.com/hammy3502/mc-vr-api/wiki/Compatibility-Between-API-Versions)
 
