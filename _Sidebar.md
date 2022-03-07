@@ -4,14 +4,15 @@
 
 [Version Compatibility](https://github.com/hammy3502/mc-vr-api/wiki/Compatibility-Between-API-Versions)
 
-### API Interfaces
+### API Interface
 
 [IVRAPI](https://github.com/hammy3502/mc-vr-api/wiki/IVRAPI)
+
+### Data Interfaces
 
 [IVRPlayer](https://github.com/hammy3502/mc-vr-api/wiki/IVRPlayer)
 
 [IVRData](https://github.com/hammy3502/mc-vr-api/wiki/IVRData)
-
 
 ### Events
 
