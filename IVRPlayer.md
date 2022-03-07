@@ -1,4 +1,4 @@
-IVRPlayer contains all VR-related information about a player.
+`IVRPlayer` contains all VR-related information about a player.
 
 `getHMD()`: Returns an IVRData that represents the HND/Headset
 
