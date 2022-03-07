@@ -5,3 +5,5 @@ Versions where `x` are different are not compatible. For example, if a mod was b
 Versions where `y` are different are forwards compatible. For example, if a mod was built with the API version `1.0.z`, but a user is running the API with the version `1.1.0`, things will work fine, however any features introduced in `1.1.z` will not work. HOWEVER, if a mod was built with the API version `1.1.z` but the user is running the API with the version `1.0.z`, using any features from `1.1.z` will fail!
 
 Versions where `z` are different are fully compatible. For example, if a mod was built with the API version `1.0.0` but a user is running the API with the version `1.0.9`, no issues should occur.
+
+The beta release `1.0.0-beta1` is a pre-release, and does not work with `1.0.z` or later.
