@@ -15,4 +15,6 @@
 
 ### Events
 
+[Events](https://github.com/hammy3502/mc-vr-api/wiki/Events)
+
 [VRPlayerTickEvent](https://github.com/hammy3502/mc-vr-api/wiki/VRPlayerTickEvent)
