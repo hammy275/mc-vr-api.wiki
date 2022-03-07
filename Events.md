@@ -2,3 +2,5 @@
 
 - The event objects themselves will never have features removed or changed, only added to. This way, code that worked before will continue to work.
 - Updates to event objects result in version changes in the same way API updates are.
+
+You can view the package containing all of the events [here](https://github.com/hammy3502/mc-vr-api/tree/master/src/main/java/net/blf02/vrapi/event).
