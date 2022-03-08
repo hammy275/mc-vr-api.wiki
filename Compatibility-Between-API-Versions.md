@@ -7,3 +7,5 @@ Versions where `y` are different are forwards compatible. For example, if a mod 
 Versions where `z` are different are fully compatible. For example, if a mod was built with the API version `1.0.0` but a user is running the API with the version `1.0.9`, no issues should occur.
 
 The beta release `1.0.0-beta1` is a pre-release, and does not work with `1.0.z` or later.
+
+**WARNING**: The server and client must be running the same major and minor version! For example, `1.3.1` and `1.3.2` are compatible, but `1.2.3` and `1.3.0` are not compatible and `1.1.1` and `2.1.1` are not compatible! 
