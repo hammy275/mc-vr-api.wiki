@@ -9,3 +9,5 @@ Versions where `z` are different are fully compatible. For example, if a mod was
 The beta release `1.0.0-beta1` is a pre-release, and does not work with `1.0.z` or later.
 
 **WARNING**: The server and client must be running the same major and minor version! For example, `1.3.1` and `1.3.2` are compatible, but `1.2.3` and `1.3.0` are not compatible and `1.1.1` and `2.1.1` are not compatible! 
+
+**NOTE**: If you are building directly from `master` (or some other development branch) no guarantees about version-compatibility are made in any way! If you want to ensure compatibility, stick to versions from CurseForge or the GitHub Releases page.
