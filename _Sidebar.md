@@ -2,6 +2,8 @@
 
 [Getting Started](https://github.com/hammy3502/mc-vr-api/wiki/Getting-Started)
 
+[Logical Sides and Ping Limitations](https://github.com/hammy3502/mc-vr-api/wiki/Logical-Sides-and-Ping-Limitations)
+
 [Version Compatibility](https://github.com/hammy3502/mc-vr-api/wiki/Compatibility-Between-API-Versions)
 
 ### API Interface
