@@ -1,6 +1,6 @@
 `mc-vr-api` uses [semantic versioning](https://semver.org/). Put simply, for a given `x.y.z` release:
 
-Versions where `x` are different are not compatible. For example, if a mod was built with API version `1.y.z` but a user is running the API with the version `2.y.z`, things will not work! **NOTE: There currently are NO plans to update past 1.y.z.**
+Versions where `x` are different are not compatible. For example, if a mod was built with API version `1.y.z` but a user is running the API with the version `2.y.z`, things will not work! **NOTE: There is currently a plan to create a 2.y.z release, see #14**
 
 Versions where `y` are different are forwards compatible. For example, if a mod was built with the API version `1.0.z`, but a user is running the API with the version `1.1.0`, things will work fine, however any features introduced in `1.1.z` will not work. HOWEVER, if a mod was built with the API version `1.1.z` but the user is running the API with the version `1.0.z`, using any features from `1.1.z` will fail!
 
