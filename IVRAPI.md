@@ -2,6 +2,8 @@ The `IVRAPI` interface contains the upper-level of the API. It contains several 
 
 `getVersionString()`: Returns the version String for the API. As of writing, this returns `"1.1.0"`.
 
+`apiActive(PlayerEntity player)`: Whether or not the VRAPI is active and running on both the logical side and client side.
+
 `getVersionArray()`: Returns the version as an array. As of writing, this returns `{1, 1, 0}`
 
 `getVRPlayer(PlayerEntity player)`: Gets an instance of IVRPlayer for the specified player, or `null` if the player is not in VR.
