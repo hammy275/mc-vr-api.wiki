@@ -1,6 +1,6 @@
 `IVRPlayer` contains all VR-related information about a player.
 
-`getHMD()`: Returns an IVRData that represents the HND/Headset
+`getHMD()`: Returns an IVRData that represents the HMD/Headset
 
 `getController0()`: Returns an IVRData that represents controller 0. This is generally the main hand in the base game.
 
