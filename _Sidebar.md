@@ -18,6 +18,6 @@
 
 [IVRData](https://github.com/hammy3502/mc-vr-api/wiki/IVRData)
 
-### Events (Removed as of 2.0.0)
+### Removed
 
-[VRPlayerTickEvent](https://github.com/hammy3502/mc-vr-api/wiki/VRPlayerTickEvent)
+[VRPlayerTickEvent](https://github.com/hammy3502/mc-vr-api/wiki/VRPlayerTickEvent) (Removed as of 2.0.0 Pre-Release 1)
