@@ -6,7 +6,15 @@ The `IVRAPI` interface contains the upper-level of the API. It contains several 
 
 `getVersionArray()`: Returns the version as an array. As of writing, this returns `{1, 1, 0}`
 
-`getVRPlayer(PlayerEntity player)`: Gets an instance of IVRPlayer for the specified player, or `null` if the player is not in VR.
+`getVRPlayer(PlayerEntity player)`: Gets an instance of IVRPlayer for the specified player based on their tick data, or `null` if the player is not in VR (or if this is being run server-side, null may also be received if the server hasn't received VR info yet).
+
+`getPreTickVRPlayer()`: Gets an instance of IVRPlayer based on the local player's tick data before the game tick. Only available client side!
+
+`getRenderVRPlayer()`: Gets an instance of IVRPlayer based on the local player's data just before the frame is rendered. Useful for custom rendering, and available only on the client!
+
+`getPreTickRoomVRPlayer()`: Gets an instance of IVRPlayer based on the local player's data relative to the room they're physically in rather than the world. This data is from before the game tick, and available client-side only!
+
+`getPostTickRoomVRPlayer()`: Gets an instance of IVRPlayer based on the local player's data relative to the room they're physically in rather than the world. This data is from after the game tick, and available client-side only!
 
 `playerInVR(PlayerEntity player)`: Returns `true` if the player is in VR, or `false` if they are not. Runs more quickly than `getVRPlayer(player) != null`.
 
