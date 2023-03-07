@@ -20,4 +20,8 @@ The `IVRAPI` interface contains the upper-level of the API. It contains several 
 
 `triggerHapticPulse(int controllerNum, float durationSeconds, @Nullable ServerPlayerEntity player)`: Triggers a haptic pulse on the specified controller numbered `controllerNum` for `durationSeconds` seconds. If the `player` argument is specified and the code is server-side, a packet will be sent to the client to trigger the specified haptic pulse.
 
-`public void triggerHapticPulse(int controllerNum, float durationSeconds, float frequency, float amplitude, float delaySeconds, @Nullable ServerPlayerEntity player)`: A more advanced version of the above `triggerHapticPulse` function, that allows specifying the `frequency` and `amplitude` of the rumble/haptic pulse. The haptics begin after `delaySeconds` sesconds.
+`triggerHapticPulse(int controllerNum, float durationSeconds, float frequency, float amplitude, float delaySeconds, @Nullable ServerPlayerEntity player)`: A more advanced version of the above `triggerHapticPulse` function, that allows specifying the `frequency` and `amplitude` of the rumble/haptic pulse. The haptics begin after `delaySeconds` sesconds.
+
+`isSeated(Player player)`: Whether the given player is currently playing using seated mode.
+
+`isLeftHanded(Player player)`: Whether the given player is using "Reverse Hands" in Vivecraft.
