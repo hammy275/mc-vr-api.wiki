@@ -16,6 +16,10 @@
 
 [IVRData](https://github.com/hammy3502/mc-vr-api/wiki/IVRData)
 
+### Dev Mode
+
+[Dev Mode](https://github.com/hammy3502/mc-vr-api/wiki/Dev-Mode)
+
 ### Removed
 
 [VRPlayerTickEvent](https://github.com/hammy3502/mc-vr-api/wiki/VRPlayerTickEvent) (Removed as of 2.0.0 Pre-Release 1)
