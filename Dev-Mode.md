@@ -15,4 +15,4 @@ Starting with `mc-vr-api` version 3.0.1, you can now test VR development without
 - The positions and rotations of the eyes are the same as the HMD.
 - Until their positions and rotations are set by pressing one of the arrow keys above, the positions of the HMD and both controllers are set at (0, 0, 0) with a look vector of (0, 0, 0).
 - The rotation matrix is set to all 0s, and the roll for the rotation matrix is 0.
-- Out of all of the API functions that retrieve an `IVRPlayer` instance, only `getVRPlayer()` uses the faked data.
+- Out of all of the API functions that retrieve an `IVRPlayer` instance, only `getVRPlayer()` uses the faked data. Other functions that retrieve `IVRPlayer` instances will return `null`, so your code will need to handle `NullPointerException`s in this case, or programatically pick which `IVRPlayer` instance to use.
